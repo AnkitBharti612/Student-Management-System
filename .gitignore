@@ -1,0 +1,16 @@
+﻿# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE and Build folders
+.vscode/
+.idea/
+*.iml
+bin/
+out/
+target/
+build/
